@@ -1,0 +1,28 @@
+{
+  "total_tasks": 147,
+  "core_tasks": 21,
+  "failed_to_parse": 0,
+  "categories": {
+    "productivity": 8,
+    "research": 12,
+    "writing": 6,
+    "coding": 14,
+    "analysis": 12,
+    "csv_analysis": 26,
+    "log_analysis": 30,
+    "meeting_analysis": 28,
+    "memory": 2,
+    "skills": 6,
+    "integrations": 3
+  },
+  "grading_type_dist": {
+    "automated": 25,
+    "llm_judge": 21,
+    "hybrid": 101
+  },
+  "avg_criteria_count": 8.0,
+  "tasks_with_workspace_files": 114,
+  "tasks_with_rubric": 92,
+  "tasks_with_automated_code": 126,
+  "multi_session_tasks": 3
+}
